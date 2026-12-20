@@ -1,0 +1,19 @@
+# Compiled class files
+*.class
+out/
+build/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Gradle
+.gradle/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
